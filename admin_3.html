@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Venues - Local Event Guide</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  .venue-card img {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: .5rem;
+    border-top-right-radius: .5rem;
+  }
+</style>
+</head>
+<body class="bg-light">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">EventGuide</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="admin_1.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="admin_2.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="admin_3.html">Venues</a></li>
+        <li class="nav-item"><a class="nav-link" href="admin_4.html">Tickets</a></li>
+        <li class="nav-item"><a class="nav-link" href="admin_5.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header Section -->
+<section class="text-center bg-primary text-white py-5">
+  <div class="container">
+    <h1 class="fw-bold">🏟️ Event Venues</h1>
+    <p class="lead">Explore our top venues for this year's events</p>
+  </div>
+</section>
+
+<!-- Venue Cards Section -->
+<section class="container py-5">
+  <div class="row g-4">
+
+    <!-- Venue 1 -->
+    <div class="col-md-4">
+      <div class="card shadow venue-card border-0">
+        <img src="https://images.unsplash.com/photo-1505842465776-3b4953ca4f44?auto=format&fit=crop&w=900&q=60" class="card-img-top" alt="Venue 1">
+        <div class="card-body">
+          <h5 class="card-title text-primary fw-bold">Grand Convention Center</h5>
+          <p class="card-text">Located in downtown San Francisco, this modern convention center features multiple halls, breakout rooms, and high-tech facilities.</p>
+          <p class="text-muted mb-1"><strong>Capacity:</strong> 5,000 People</p>
+          <p class="text-muted"><strong>Address:</strong> 123 Main St, San Francisco, CA</p>
+          <a href="#" class="btn btn-outline-primary w-100">View on Map</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Venue 2 -->
+    <div class="col-md-4">
+      <div class="card shadow venue-card border-0">
+        <img src="https://images.unsplash.com/photo-1575320181282-42b30b3d5d95?auto=format&fit=crop&w=900&q=60" class="card-img-top" alt="Venue 2">
+        <div class="card-body">
+          <h5 class="card-title text-primary fw-bold">Riverside Amphitheater</h5>
+          <p class="card-text">An open-air venue by the river, perfect for music concerts, cultural shows, and evening festivals with scenic views.</p>
+          <p class="text-muted mb-1"><strong>Capacity:</strong> 3,000 People</p>
+          <p class="text-muted"><strong>Address:</strong> 45 Riverside Dr, Los Angeles, CA</p>
+          <a href="#" class="btn btn-outline-primary w-100">View on Map</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Venue 3 -->
+    <div class="col-md-4">
+      <div class="card shadow venue-card border-0">
+        <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=900&q=60" class="card-img-top" alt="Venue 3">
+        <div class="card-body">
+          <h5 class="card-title text-primary fw-bold">City Exhibition Hall</h5>
+          <p class="card-text">A premium indoor space with air conditioning, modular stages, and digital projection systems, ideal for tech expos and seminars.</p>
+          <p class="text-muted mb-1"><strong>Capacity:</strong> 2,000 People</p>
+          <p class="text-muted"><strong>Address:</strong> 789 Market Ave, Chicago, IL</p>
+          <a href="#" class="btn btn-outline-primary w-100">View on Map</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Map Section -->
+<section class="bg-white py-5">
+  <div class="container text-center">
+    <h2 class="text-primary mb-3">📍 Venue Map</h2>
+    <p>Find all our venues on the map below</p>
+    <iframe 
+      src="https://www.google.com/maps?q=USA+Event+Venues&output=embed"
+      width="100%" height="400" style="border:0;" allowfullscreen loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3 mt-5">
+  <p class="mb-0">© 2025 EventGuide | All Rights Reserved</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
